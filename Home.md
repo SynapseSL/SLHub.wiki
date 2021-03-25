@@ -18,7 +18,7 @@ Here can you set up Dummies that teleports players to a different Location if th
 ### Servers
 Here can you create Dummies that brings the players to different Servers (The Servers must be on the same IP)
 If you want to display the Amount of the Players is there 3 Ways
-1. Central Server: You set `apiType` to `Northwood` and type in your Server Console `!api show`. The token that is displayed must be set in `token` and afterwards go to [this](https://servers.scpslgame.com/) list and search your server. If you found your Server you can click on it and copy `accountId` into `id.
+1. Central Server: You set `apiType` to `Northwood` and type in your Server Console `!api show`. The token that is displayed must be set in `token` and afterwards go to [this](https://servers.scpslgame.com/) list and search your server. If you found your Server you can click on it and copy `accountId` into `id`.
 2. Anomalous: You can use the API from the Anomalous Group, but this can display the wrong Player count sometimes. Set `apiType` to `Anomalous` and set `ip` to your Ip and you are Done.
 3. Custom Url: If you can't use one of the above method you have to set `apiType` to `Custom` and set `customUrl` to your RestAPI. The Plugin expects a json that is structured like this:
 ```
