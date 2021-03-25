@@ -10,7 +10,7 @@ As all Syml files it has multiple Sections:
 This section is for the main configs and are all mostly self explaining. A List of Doors and Elevators can you find [here](https://docs.synapsesl.xyz/resources)
 
 ### MessageDummies
-Message Dummies are Dummies that does nothing except displaying a message if you set them up (they are useful for giving players information)
+Message Dummies are Dummies that does nothing except displaying a message if you set them up (they are useful for giving players information). You can get a Mappoint with the `Mappoint` [Command](https://docs.synapsesl.xyz/setup/commands)
 
 ### Teleporter
 Here can you set up Dummies that teleports players to a different Location if they walk into them
