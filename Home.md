@@ -33,6 +33,8 @@ If you want to display the Amount of the Players there are 2 Options
 ]
 ```
 
+**You have to install Newtonsoft in your depenedencies if you want to display the player count!**
+
 ### Addon Sections
 Addons can create a Section with they own Configs in the File after you started the server once with the addon installed
 
